@@ -39,6 +39,8 @@
 - Provide more advanced path finding algorithm for enemies
 - Enable usage of several spawners [Editor]
 - Enable more complex paths [Editor]
+- Provide 10 standard levels and include them to the game package
+- Provide accurate balance for the game (turret costs, enemy waves, etc.)
 
 ### v0.4 - Camera, Action!
 - Screen resolution change
