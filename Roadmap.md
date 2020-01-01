@@ -19,11 +19,12 @@
 
 ### v0.2 - New level
 - Game editor
-	- Level Structure
-	- Number of waves
-	- Wave genertion strategy
-	- Enemy types
-	- Turret types
+  - Level Structure
+  - Number of waves
+  - Wave genertion strategy
+  - Enemy types
+  - Turret types
+  - Start amount of pixels 
 - Update 'Game Play Screen'
 	- Introduce game level select screen
 		- Played statistics (win/loose/overal time/recor time)
