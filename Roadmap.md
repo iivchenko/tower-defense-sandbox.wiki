@@ -13,7 +13,7 @@
 		- Game Settings (empty, with back button)
 - Three basic/simple turrets
 - Three basic/simple enemies (Standard, Fast, Hard)
-- Enemy spawner  with simple and predefined spawning strategy (30 waves)
+- Enemy spawner  with simple and predefined spawning strategy (10 waves)
 - Resource earning system
 - Game versioning
 
@@ -21,7 +21,7 @@
 - Game editor
   - Level Structure
   - Number of waves
-  - Wave genertion strategy
+  - Wave generation strategy
   - Enemy types
   - Turret types
   - Start amount of pixels 
@@ -34,7 +34,7 @@
 ### v0.3 - New threat
 - New turrets
 	- Over time damage Turret
-	- Armo reduce Turret
+	- Armor reduce Turret
 - New enemies
 	- Armored enemy
 - Provide more advanced path finding algorithm for enemies
@@ -54,7 +54,7 @@
 ### v0.9 - Hardcore
 - New game mode
 	- Procedural level genertion
-	- Inteligent wave generation - AI take advantage based on its resources and resource of the player
+	- Intelligent wave generation - AI take advantage based on its resources and resource of the player
 
 ### v1.0 Polish game
 - Provide more advanced game colors
@@ -64,7 +64,7 @@
 - Polish game entities
 	- Provide more advanced graphics, animation, colors
 	- Provide sounds
-- Game Settigns
+- Game Settings
 	- Sounds volume
 	- Music volume
 	- Resolution
