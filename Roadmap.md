@@ -50,6 +50,7 @@
 
 ### v0.5 - Don't run so fast!
 - Implement game time forces - pause, speed up, slow down
+- When game is not active - automatically pause it
 
 ### v0.9 - Hardcore
 - New game mode
