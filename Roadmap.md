@@ -17,7 +17,12 @@
 - Resource earning system
 - Game versioning
 
-### v0.2 - New level
+### v0.2 - Camera, Action!
+- Screen resolution change
+- Implement camera: zoom, movement; As a base for different screen resolutions and base for the Android device
+- Populate Settings Screen with resolution change functionality
+
+### v0.3 - New level
 - Game editor
   - Level Structure
   - Number of waves
@@ -31,7 +36,7 @@
 		- Level name
 		- Level mini map
 
-### v0.3 - New threat
+### v0.4 - New threat
 - New turrets
 	- Over time damage Turret
 	- Armor reduce Turret
@@ -42,11 +47,6 @@
 - Enable more complex paths [Editor]
 - Provide 10 standard levels and include them to the game package
 - Provide accurate balance for the game (turret costs, enemy waves, etc.)
-
-### v0.4 - Camera, Action!
-- Screen resolution change
-- Implement camera: zoom, movement; As a base for different screen resolutions and base for the Android device
-- Populate Settings Screen with resolution change functionality
 
 ### v0.5 - Don't run so fast!
 - Implement game time forces - pause, speed up, slow down
