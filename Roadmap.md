@@ -21,6 +21,8 @@
 - Screen resolution change
 - Implement camera: zoom, movement; As a base for different screen resolutions and base for the Android device
 - Populate Settings Screen with resolution change functionality
+- Port game to Linux
+- Port game to Android
 
 ### v0.3 - New level
 - Game editor
@@ -69,9 +71,3 @@
 	- Sounds volume
 	- Music volume
 	- Resolution
-
-### v1.1 - Port to Linux
-- Port game to Linux
-
-### v1.2 - Port to Android
-- Port game to Android
