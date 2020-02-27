@@ -34,7 +34,7 @@
   - Start amount of pixels 
 - Update 'Game Play Screen'
 	- Introduce game level select screen
-		- Played statistics (win/loose/overal time/recor time)
+		- Played statistics (win/loose/overall time/record time)
 		- Level name
 		- Level mini map
 
