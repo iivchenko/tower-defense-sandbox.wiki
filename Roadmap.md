@@ -32,6 +32,11 @@
   - Enemy types
   - Turret types
   - Start amount of pixels 
+  - Start level from the Game Editor screen
+  - Level validation 
+    - At least one Spawner
+    - At least one Receiver
+    - All spawners and receivers are accessible by enemies
 - Update 'Game Play Screen'
 	- Introduce game level select screen
 		- Played statistics (win/loose/overall time/record time)
