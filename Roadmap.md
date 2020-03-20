@@ -24,26 +24,25 @@
 - Port game to Linux
 - Port game to Android
 
-### v0.3 - New level
-- Game editor
+### v0.3 - Don't run so fast!
+- Implement game time forces - pause, speed up, slow down
+- When game is not active - automatically pause it
+
+### v0.4 - Hardcore
+- New game mode
+	- Procedural level genertion
+	- Intelligent wave generation - AI take advantage based on its resources and resource of the player
+- Debug mode
+  - Make Game Editor available only in debug mode
+  - Make Game Editor possible to run game 
   - Level Structure
   - Number of waves
   - Wave generation strategy
   - Enemy types
   - Turret types
   - Start amount of pixels 
-  - Start level from the Game Editor screen
-  - Level validation 
-    - At least one Spawner
-    - At least one Receiver
-    - All spawners and receivers are accessible by enemies
-- Update 'Game Play Screen'
-	- Introduce game level select screen
-		- Played statistics (win/loose/overall time/record time)
-		- Level name
-		- Level mini map
 
-### v0.4 - New threat
+### v0.5 - New threat
 - New turrets
 	- Over time damage Turret
 	- Armor reduce Turret
@@ -54,15 +53,6 @@
 - Enable more complex paths [Editor]
 - Provide 10 standard levels and include them to the game package
 - Provide accurate balance for the game (turret costs, enemy waves, etc.)
-
-### v0.5 - Don't run so fast!
-- Implement game time forces - pause, speed up, slow down
-- When game is not active - automatically pause it
-
-### v0.9 - Hardcore
-- New game mode
-	- Procedural level genertion
-	- Intelligent wave generation - AI take advantage based on its resources and resource of the player
 
 ### v1.0 Polish game
 - Provide more advanced game colors
