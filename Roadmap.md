@@ -21,26 +21,19 @@
 - Screen resolution change
 - Implement camera: zoom, movement; As a base for different screen resolutions and base for the Android device
 - Populate Settings Screen with resolution change functionality
-- Port game to Linux
 - Port game to Android
 
 ### v0.3 - Don't run so fast!
 - Implement game time forces - pause, speed up, slow down
 - When game is not active - automatically pause it
+- F# refactoring
 
 ### v0.4 - Hardcore
 - New game mode
-	- Procedural level genertion
-	- Intelligent wave generation - AI take advantage based on its resources and resource of the player
+  - Procedural level generation
+  - Intelligent wave generation - AI take advantage based on its resources and resource of the player
 - Debug mode
-  - Make Game Editor available only in debug mode
-  - Make Game Editor possible to run game 
-  - Level Structure
-  - Number of waves
-  - Wave generation strategy
-  - Enemy types
-  - Turret types
-  - Start amount of pixels 
+  - Make Game Editor level available only in debug mode
 
 ### v0.5 - New threat
 - New turrets
