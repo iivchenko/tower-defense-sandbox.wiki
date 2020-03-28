@@ -55,6 +55,7 @@
 - Polish game entities
 	- Provide more advanced graphics, animation, colors
 	- Provide sounds
+  - Move game grid from front to back
 - Game Settings
 	- Sounds volume
 	- Music volume
