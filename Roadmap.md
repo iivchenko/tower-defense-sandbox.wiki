@@ -20,7 +20,6 @@
 ### v0.2 - Camera, Action!
 - Screen resolution change
 - Implement camera: zoom, movement; As a base for different screen resolutions and base for the Android device
-- Populate Settings Screen with resolution change functionality
 - Port game to Android
 
 ### v0.3 - Don't run so fast!
