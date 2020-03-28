@@ -1,4 +1,4 @@
-### v0.1 - Prototype/Bones
+### v0.1 - Prototype/Bones [DONE]
 - Screens
 	- Main Menu screen
 		- Game Play screen (empty, with back button)
@@ -17,7 +17,7 @@
 - Resource earning system
 - Game versioning
 
-### v0.2 - Camera, Action!
+### v0.2 - Camera, Action! [DONE]
 - Screen resolution change
 - Implement camera: zoom, movement; As a base for different screen resolutions and base for the Android device
 - Port game to Android
@@ -36,10 +36,10 @@
 
 ### v0.5 - New threat
 - New turrets
-	- Over time damage Turret
-	- Armor reduce Turret
+  - Over time damage Turret
+  - Armor reduce Turret
 - New enemies
-	- Armored enemy
+  - Armored enemy
 - Provide more advanced path finding algorithm for enemies
 - Enable usage of several spawners [Editor]
 - Enable more complex paths [Editor]
@@ -49,13 +49,9 @@
 ### v1.0 Polish game
 - Provide more advanced game colors
 - Provide in game sounds
-	- Main Menu peacfull music
-	- In game hard music tracks
+  - Main Menu peaceful music
+  - In game hard music tracks
 - Polish game entities
-	- Provide more advanced graphics, animation, colors
-	- Provide sounds
+  - Provide more advanced graphics, animation, colors
+  - Provide sounds
   - Move game grid from front to back
-- Game Settings
-	- Sounds volume
-	- Music volume
-	- Resolution
