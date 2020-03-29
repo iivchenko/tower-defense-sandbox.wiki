@@ -34,6 +34,11 @@
 - Debug mode
   - Make Game Editor level available only in debug mode
 
+### v0.4.1 - Polishing Hardcore
+- Bug fix
+- Game balance improvement
+- Android/Desktop user experience improvement
+
 ### v0.5 - New threat
 - New turrets
   - Over time damage Turret
