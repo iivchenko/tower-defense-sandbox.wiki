@@ -32,7 +32,8 @@
   - Procedural level generation
   - Intelligent wave generation - AI take advantage based on its resources and resource of the player
 - Debug mode
-  - Make Game Editor level available only in debug mode
+  - Remove level from the original games (windows/android)
+  - Add level and ability to start custom level to the Editor 
 
 ### v0.4.1 - Polishing Hardcore
 - Bug fix
