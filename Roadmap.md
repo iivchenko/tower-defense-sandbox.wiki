@@ -22,12 +22,12 @@
 - Implement camera: zoom, movement; As a base for different screen resolutions and base for the Android device
 - Port game to Android
 
-### v0.3 - Don't run so fast! [IN-PROGRESS]
+### v0.3 - Don't run so fast! [DONE]
 - Implement game time forces - pause, speed up, slow down
 - When game is not active - automatically pause it
 - F# refactoring
 
-### v0.4 - Hardcore
+### v0.4 - Hardcore [IN-PROGRESS]
 - New game mode
   - Procedural level generation
   - Intelligent wave generation - AI take advantage based on its resources and resource of the player
