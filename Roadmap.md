@@ -27,7 +27,7 @@
 - When game is not active - automatically pause it
 - F# refactoring
 
-### v0.4 - Hardcore [IN-PROGRESS]
+### v0.4 - Hardcore [DONE]
 - New game mode
   - Procedural level generation
   - Intelligent wave generation - AI take advantage based on its resources and resource of the player
@@ -35,7 +35,7 @@
   - Remove level from the original games (windows/android)
   - Add level and ability to start custom level to the Editor 
 
-### v0.4.1 - Polishing Hardcore
+### v0.4.1 - Polishing Hardcore [IN-PROGRESS]
 - Bug fix
 - Game balance improvement
 - Android/Desktop user experience improvement
